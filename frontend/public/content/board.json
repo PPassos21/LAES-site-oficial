@@ -1,46 +1,53 @@
 {
-  "intro": "A diretoria e os membros da LAES só entram no site com autorização. Até a Liga enviar nomes, cargos e fotos oficiais, os espaços abaixo ficam provisórios.",
+  "intro": "Diretoria e tutor da LAES, conforme informações oficiais fornecidas pela Liga. Fotos serão publicadas somente com autorização e arquivo enviado pela diretoria.",
   "members": [
     {
       "id": "dir-1",
-      "name": "[Nome a confirmar pela LAES]",
-      "role": "Presidência",
-      "bio": "[conteúdo a confirmar pela LAES]",
+      "name": "Amanda Victória Borges Silva",
+      "role": "Presidente",
+      "bio": "Presidência da Liga Acadêmica de Engenharia de Software.",
       "photo": ""
     },
     {
       "id": "dir-2",
-      "name": "[Nome a confirmar pela LAES]",
-      "role": "Vice-presidência",
-      "bio": "[conteúdo a confirmar pela LAES]",
+      "name": "Marcos Vinicius Muniz Arruda",
+      "role": "Vice-Presidente",
+      "bio": "Vice-presidência da LAES.",
       "photo": ""
     },
     {
       "id": "dir-3",
-      "name": "[Nome a confirmar pela LAES]",
-      "role": "Secretaria",
-      "bio": "[conteúdo a confirmar pela LAES]",
+      "name": "Davi Abreu de Almeida",
+      "role": "Secretário Geral",
+      "bio": "Secretaria geral da Liga.",
       "photo": ""
     },
     {
       "id": "dir-4",
-      "name": "[Nome a confirmar pela LAES]",
-      "role": "Comunicação",
-      "bio": "[conteúdo a confirmar pela LAES]",
+      "name": "Emilly Vitória dos Santos Reis",
+      "role": "Tech Lead de Eventos",
+      "bio": "Coordenação técnica de eventos da LAES.",
       "photo": ""
     },
     {
       "id": "dir-5",
-      "name": "[Nome a confirmar pela LAES]",
-      "role": "Projetos",
-      "bio": "[conteúdo a confirmar pela LAES]",
+      "name": "Elias Laignier Santos de Oliveira",
+      "role": "Diretoria de Extensão, Pesquisa e Ensino",
+      "bio": "Frente de extensão, pesquisa e ensino.",
       "photo": ""
     },
     {
       "id": "dir-6",
-      "name": "[Nome a confirmar pela LAES]",
-      "role": "Tutor(a) / professor(a)",
-      "bio": "[conteúdo a confirmar pela LAES]",
+      "name": "Willian Douglas Lima Ribeiro Pugas",
+      "role": "Diretoria de Marketing",
+      "bio": "Comunicação e atualização de conteúdos da Liga.",
+      "photo": ""
+    },
+    {
+      "id": "dir-7",
+      "name": "Prof. Me. Silvano Malfatti",
+      "role": "Tutor",
+      "bio": "Tutor da Liga Acadêmica de Engenharia de Software.",
       "photo": ""
     }
   ]

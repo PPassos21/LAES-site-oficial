@@ -32,7 +32,7 @@ export function BoardPage() {
             <div className="eyebrow">{member.role}</div>
             <h3>{member.name}</h3>
             <p className="muted">{member.bio}</p>
-            <span className="provisional">Autorização pendente</span>
+            {!member.photo ? <span className="provisional">Foto a confirmar</span> : null}
           </article>
         ))}
       </div>
