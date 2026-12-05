@@ -1,0 +1,83 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id       String @id @default(uuid())
+  name     String
+  email    String @unique
+  password String
+
+  profiles Profile[]
+  events   Event[]
+
+  @@map("users")
+}
+
+model Profile {
+  id           String    @id @default(uuid())
+  authorId     String    @map("author_id")
+  name         String
+  position     String
+  attachmentId String    @unique
+  createdAt    DateTime  @default(now()) @map("created_at")
+  updatedAt    DateTime? @updatedAt @map("updated_at")
+
+  author     User       @relation(fields: [authorId], references: [id])
+  attachment Attachment @relation(fields: [attachmentId], references: [id])
+
+  @@map("profiles")
+}
+
+model Event {
+  id          String    @id @default(uuid())
+  authorId    String    @map("author_id")
+  title       String
+  slug        String    @unique
+  description String
+  category    String
+  startAt     DateTime  @map("start_at")
+  location    String
+  speaker     String?
+  vacancies   Int?
+  createdAt   DateTime  @default(now()) @map("created_at")
+  updatedAt   DateTime? @updatedAt @map("updated_at")
+
+  author User @relation(fields: [authorId], references: [id])
+
+  subscriptions EventSubscription[]
+  attachments   Attachment[]
+
+  @@map("events")
+}
+
+model EventSubscription {
+  id        String   @id @default(uuid())
+  eventId   String   @map("event_id")
+  name      String
+  email     String
+  phone     String
+  createdAt DateTime @default(now()) @map("created_at")
+
+  event Event @relation(fields: [eventId], references: [id])
+
+  @@map("event_subscriptions")
+}
+
+model Attachment {
+  id      String   @id @default(uuid())
+  title   String
+  url     String
+  isMain  Boolean  @default(false) @map("is_main")
+  eventId String?  @map("event_id")
+  profile Profile?
+
+  event Event? @relation(fields: [eventId], references: [id])
+
+  @@map("attachments")
+}
