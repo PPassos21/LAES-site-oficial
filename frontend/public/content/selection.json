@@ -1,29 +1,31 @@
 {
   "title": "Processo seletivo",
-  "intro": "Quer entrar na LAES? As etapas oficiais devem ser confirmadas pela diretoria. Enquanto isso, o fluxo abaixo serve de estrutura no site.",
-  "status": "[Status a confirmar pela LAES — aberto / em breve / encerrado]",
+  "intro": "O ingresso na LAES é regido por edital próprio, elaborado e divulgado pela diretoria. Acompanhe os canais oficiais para datas e formulário de cada edição.",
+  "status": "Divulgado por edital próprio da diretoria — acompanhe Instagram @laes.eng e e-mail oficial",
   "steps": [
     {
-      "title": "Acompanhe os canais oficiais",
-      "text": "[conteúdo a confirmar pela LAES] Instagram, LinkedIn e avisos na UniCatólica."
+      "title": "Acompanhe o edital",
+      "text": "O processo seletivo é regido por edital próprio divulgado pela diretoria da LAES."
     },
     {
-      "title": "Inscrição",
-      "text": "[conteúdo a confirmar pela LAES] Formulário ou link oficial quando a Liga publicar o edital."
+      "title": "Confira os pré-requisitos",
+      "text": "É necessário estar regularmente matriculado no curso de Engenharia de Software, a partir do 3º período."
     },
     {
-      "title": "Entrevista / dinâmica",
-      "text": "[conteúdo a confirmar pela LAES] Etapa presencial ou on-line, conforme o edital."
+      "title": "Prepare sua candidatura",
+      "text": "Possuir bom currículo acadêmico, demonstrar interesse pela área e ter disponibilidade para as atividades da Liga."
     },
     {
-      "title": "Resultado e integração",
-      "text": "[conteúdo a confirmar pela LAES] Boas-vindas e encaixe nas frentes da Liga."
+      "title": "Inscreva-se e acompanhe",
+      "text": "Siga as orientações do edital vigente e os comunicados oficiais da LAES (Instagram e e-mail)."
     }
   ],
   "requirements": [
-    "[conteúdo a confirmar pela LAES] Ser estudante do curso / instituição indicada no edital",
-    "[conteúdo a confirmar pela LAES] Disponibilidade para reuniões e eventos",
-    "[conteúdo a confirmar pela LAES] Interesse em tecnologia e trabalho em equipe"
+    "Estar regularmente matriculado no curso de Engenharia de Software",
+    "Estar a partir do 3º período",
+    "Possuir bom currículo acadêmico",
+    "Demonstrar interesse pela área",
+    "Ter disponibilidade para participar das atividades da Liga"
   ],
   "cta": {
     "label": "Falar com a Liga",

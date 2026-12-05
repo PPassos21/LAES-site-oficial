@@ -1,26 +1,12 @@
 {
-  "intro": "Parceiros e apoios da LAES só entram com autorização. Até a lista oficial, mantemos espaços provisórios.",
+  "intro": "Instituição e apoiadores da LAES. Novos parceiros entram no site somente com autorização da Liga.",
   "items": [
     {
-      "id": "par-1",
+      "id": "par-unicatolica",
       "name": "UniCatólica",
       "type": "Instituição",
-      "description": "Centro Universitário Católica do Tocantins — casa da LAES.",
+      "description": "Centro Universitário Católica do Tocantins — instituição à qual a LAES está vinculada.",
       "url": "https://to.catolica.edu.br/portal/"
-    },
-    {
-      "id": "par-2",
-      "name": "[Parceiro a confirmar pela LAES]",
-      "type": "Comunidade / empresa",
-      "description": "[conteúdo a confirmar pela LAES] Não publicamos nomes de parceiros como oficiais sem autorização.",
-      "url": ""
-    },
-    {
-      "id": "par-3",
-      "name": "[Parceiro a confirmar pela LAES]",
-      "type": "Comunidade / empresa",
-      "description": "[conteúdo a confirmar pela LAES]",
-      "url": ""
     }
   ]
 }
