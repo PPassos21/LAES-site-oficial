@@ -1,0 +1,29 @@
+{
+  "intro": "Projetos e iniciativas da Liga. Substitua os itens abaixo pelos oficiais quando a LAES enviar a lista.",
+  "items": [
+    {
+      "id": "proj-site",
+      "title": "Site oficial da LAES",
+      "status": "em andamento",
+      "tags": ["web", "comunicação", "institucional"],
+      "summary": "Canal oficial para apresentar a Liga, eventos, projetos e formas de participação.",
+      "description": "[conteúdo a confirmar pela LAES] Este site faz parte da entrega acadêmica e deve ser validado pela diretoria antes de virar o endereço definitivo da Liga."
+    },
+    {
+      "id": "proj-oficinas",
+      "title": "[Projeto a confirmar pela LAES]",
+      "status": "planejado",
+      "tags": ["oficinas", "formação"],
+      "summary": "Placeholder para um projeto real de oficinas ou mentoria.",
+      "description": "[conteúdo a confirmar pela LAES] Não inventamos nome, parceiro ou resultado como se fosse oficial."
+    },
+    {
+      "id": "proj-desafio",
+      "title": "[Projeto a confirmar pela LAES]",
+      "status": "planejado",
+      "tags": ["inovação", "competição"],
+      "summary": "Espaço reservado para iniciativas como desafios e encontros práticos citados em materiais públicos.",
+      "description": "[conteúdo a confirmar pela LAES] Detalhes, datas e responsáveis devem vir da Liga."
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "heroKicker": "UniCatólica · Palmas/TO",
+  "heroTitle": "Liga Acadêmica de Engenharia de Software",
+  "heroText": "Um endereço oficial para calouros, alunos, professores, empresas e a comunidade conhecerem a LAES, acompanharem o que ela faz e saberem como participar.",
+  "highlights": [
+    {
+      "title": "Eventos e oficinas",
+      "text": "Encontros abertos à comunidade acadêmica e ao público externo."
+    },
+    {
+      "title": "Projetos da Liga",
+      "text": "Iniciativas que aproximam a formação do mercado de tecnologia."
+    },
+    {
+      "title": "Como participar",
+      "text": "Acompanhe o processo seletivo e fale com a diretoria."
+    }
+  ],
+  "ctaPrimary": { "label": "Ver eventos", "to": "/eventos" },
+  "ctaSecondary": { "label": "Quero participar", "to": "/processo-seletivo" }
+}

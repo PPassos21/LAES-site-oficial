@@ -1,0 +1,38 @@
+{
+  "intro": "Agenda da LAES. Atualize este arquivo para publicar novos encontros sem alterar o código das páginas.",
+  "items": [
+    {
+      "id": "evt-1",
+      "title": "[Evento a confirmar pela LAES]",
+      "slug": "evento-a-confirmar-1",
+      "category": "Workshop",
+      "date": "2026-04-15T19:00:00-03:00",
+      "location": "UniCatólica · Campus a confirmar",
+      "summary": "Atividade provisória para estrutura do site. Substitua por evento real autorizado pela Liga.",
+      "description": "[conteúdo a confirmar pela LAES] Descrição completa, convidados e vagas devem ser informados pela diretoria.",
+      "registrationOpen": true
+    },
+    {
+      "id": "evt-2",
+      "title": "[Evento a confirmar pela LAES]",
+      "slug": "evento-a-confirmar-2",
+      "category": "Palestra",
+      "date": "2026-05-10T19:00:00-03:00",
+      "location": "Palmas/TO · local a confirmar",
+      "summary": "Placeholder de palestra futura para testar filtros e inscrição.",
+      "description": "[conteúdo a confirmar pela LAES]",
+      "registrationOpen": true
+    },
+    {
+      "id": "evt-3",
+      "title": "[Evento passado a confirmar pela LAES]",
+      "slug": "evento-passado-a-confirmar",
+      "category": "Oficina",
+      "date": "2025-08-06T19:00:00-03:00",
+      "location": "Palmas/TO",
+      "summary": "Exemplo de item no histórico. Não trata como registro oficial até a LAES confirmar.",
+      "description": "[conteúdo a confirmar pela LAES]",
+      "registrationOpen": false
+    }
+  ]
+}

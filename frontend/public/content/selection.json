@@ -1,0 +1,32 @@
+{
+  "title": "Processo seletivo",
+  "intro": "Quer entrar na LAES? As etapas oficiais devem ser confirmadas pela diretoria. Enquanto isso, o fluxo abaixo serve de estrutura no site.",
+  "status": "[Status a confirmar pela LAES — aberto / em breve / encerrado]",
+  "steps": [
+    {
+      "title": "Acompanhe os canais oficiais",
+      "text": "[conteúdo a confirmar pela LAES] Instagram, LinkedIn e avisos na UniCatólica."
+    },
+    {
+      "title": "Inscrição",
+      "text": "[conteúdo a confirmar pela LAES] Formulário ou link oficial quando a Liga publicar o edital."
+    },
+    {
+      "title": "Entrevista / dinâmica",
+      "text": "[conteúdo a confirmar pela LAES] Etapa presencial ou on-line, conforme o edital."
+    },
+    {
+      "title": "Resultado e integração",
+      "text": "[conteúdo a confirmar pela LAES] Boas-vindas e encaixe nas frentes da Liga."
+    }
+  ],
+  "requirements": [
+    "[conteúdo a confirmar pela LAES] Ser estudante do curso / instituição indicada no edital",
+    "[conteúdo a confirmar pela LAES] Disponibilidade para reuniões e eventos",
+    "[conteúdo a confirmar pela LAES] Interesse em tecnologia e trabalho em equipe"
+  ],
+  "cta": {
+    "label": "Falar com a Liga",
+    "to": "/contato"
+  }
+}
