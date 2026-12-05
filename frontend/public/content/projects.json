@@ -1,29 +1,53 @@
 {
-  "intro": "Projetos e iniciativas da Liga. Substitua os itens abaixo pelos oficiais quando a LAES enviar a lista.",
+  "intro": "Projetos e iniciativas da LAES. Os itens concluídos e as ações contínuas foram informados pela diretoria no levantamento oficial.",
   "items": [
     {
-      "id": "proj-site",
-      "title": "Site oficial da LAES",
+      "id": "proj-demodaty",
+      "title": "DEMODAY",
+      "status": "concluído",
+      "tags": ["evento", "demonstração", "projetos"],
+      "summary": "Evento de demonstração de projetos e práticas em Engenharia de Software.",
+      "description": "Iniciativa concluída da LAES voltada à apresentação de trabalhos e aproximação entre estudantes e práticas do mercado."
+    },
+    {
+      "id": "proj-wave",
+      "title": "The Wave Tour",
+      "status": "concluído",
+      "tags": ["evento", "comunidade", "design"],
+      "summary": "Participação e articulação em atividades do The Wave Tour.",
+      "description": "Ação concluída citada pela LAES entre as iniciativas já realizadas pela Liga."
+    },
+    {
+      "id": "proj-fof",
+      "title": "FOF",
+      "status": "concluído",
+      "tags": ["comunidade", "parceria"],
+      "summary": "Iniciativa realizada em parceria com a comunidade Friends of Figma.",
+      "description": "Projeto/evento concluído listado pela diretoria da LAES no levantamento oficial."
+    },
+    {
+      "id": "proj-figma-party",
+      "title": "Figma Party",
+      "status": "concluído",
+      "tags": ["design", "oficina", "Figma"],
+      "summary": "Encontro prático voltado a design e ferramentas de interface.",
+      "description": "Atividade concluída da LAES com foco em capacitação e comunidade de design."
+    },
+    {
+      "id": "proj-hackarun",
+      "title": "Hackarun",
+      "status": "concluído",
+      "tags": ["hackathon", "inovação", "prática"],
+      "summary": "Desafio prático de desenvolvimento e inovação.",
+      "description": "Iniciativa concluída da Liga para estimular solução de problemas com software."
+    },
+    {
+      "id": "proj-workshops",
+      "title": "Workshops, oficinas e palestras",
       "status": "em andamento",
-      "tags": ["web", "comunicação", "institucional"],
-      "summary": "Canal oficial para apresentar a Liga, eventos, projetos e formas de participação.",
-      "description": "[conteúdo a confirmar pela LAES] Este site faz parte da entrega acadêmica e deve ser validado pela diretoria antes de virar o endereço definitivo da Liga."
-    },
-    {
-      "id": "proj-oficinas",
-      "title": "[Projeto a confirmar pela LAES]",
-      "status": "planejado",
-      "tags": ["oficinas", "formação"],
-      "summary": "Placeholder para um projeto real de oficinas ou mentoria.",
-      "description": "[conteúdo a confirmar pela LAES] Não inventamos nome, parceiro ou resultado como se fosse oficial."
-    },
-    {
-      "id": "proj-desafio",
-      "title": "[Projeto a confirmar pela LAES]",
-      "status": "planejado",
-      "tags": ["inovação", "competição"],
-      "summary": "Espaço reservado para iniciativas como desafios e encontros práticos citados em materiais públicos.",
-      "description": "[conteúdo a confirmar pela LAES] Detalhes, datas e responsáveis devem vir da Liga."
+      "tags": ["capacitação", "contínuo", "formação"],
+      "summary": "Ações periódicas de capacitação prática e teórica em Engenharia de Software.",
+      "description": "Frente contínua da LAES para complementar a formação dos estudantes ao longo do semestre, com workshops, oficinas e palestras."
     }
   ]
 }
