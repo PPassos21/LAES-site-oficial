@@ -20,21 +20,28 @@ export function BoardPage() {
       <ContentState loading={loading} error={error} />
 
       <div className="card-grid">
-        {(data?.members ?? []).map((member) => (
-          <article className="soft-card" key={member.id}>
-            <div className="avatar" aria-hidden>
-              {member.photo ? (
-                <img src={member.photo} alt={`Foto de ${member.name}`} />
-              ) : (
-                member.role.slice(0, 1)
-              )}
-            </div>
-            <div className="eyebrow">{member.role}</div>
-            <h3>{member.name}</h3>
-            <p className="muted">{member.bio}</p>
-            {!member.photo ? <span className="provisional">Foto a confirmar</span> : null}
-          </article>
-        ))}
+        {(data?.members ?? []).map((member) => {
+          const photoSrc = member.photo
+            ? member.photo.startsWith('http') || member.photo.startsWith('/')
+              ? member.photo
+              : `${import.meta.env.BASE_URL}${member.photo}`
+            : null
+
+          return (
+            <article className="soft-card" key={member.id}>
+              <div className="avatar">
+                {photoSrc ? (
+                  <img src={photoSrc} alt={`Foto de ${member.name}`} />
+                ) : (
+                  <span aria-hidden>{member.role.slice(0, 1)}</span>
+                )}
+              </div>
+              <div className="eyebrow">{member.role}</div>
+              <h3>{member.name}</h3>
+              <p className="muted">{member.bio}</p>
+            </article>
+          )
+        })}
       </div>
     </div>
   )
