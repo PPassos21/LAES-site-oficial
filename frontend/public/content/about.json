@@ -1,34 +1,38 @@
 {
-  "mission": "[conteúdo a confirmar pela LAES] Complementar a formação em Engenharia de Software com prática, eventos e conexão com o mercado.",
-  "vision": "[conteúdo a confirmar pela LAES] Ser referência estudantil em tecnologia no Tocantins, formando profissionais atualizados e colaborativos.",
+  "mission": "Complementar a formação acadêmica em Engenharia de Software integrando ensino, pesquisa, extensão e prática de mercado.",
+  "vision": "Ser referência acadêmica em inovação e aplicação de soluções tecnológicas para problemas reais.",
   "values": [
     {
-      "title": "Colaboração",
-      "text": "[conteúdo a confirmar pela LAES] Aprender e construir em grupo."
+      "title": "Trabalho em equipe",
+      "text": "Construir juntos, com colaboração e responsabilidade compartilhada."
     },
     {
-      "title": "Prática",
-      "text": "[conteúdo a confirmar pela LAES] Tirar ideias do papel com oficinas e projetos."
+      "title": "Liderança",
+      "text": "Desenvolver protagonismo estudantil na organização de atividades e projetos."
     },
     {
-      "title": "Atualização",
-      "text": "[conteúdo a confirmar pela LAES] Acompanhar ferramentas e tendências do mercado."
+      "title": "Inovação",
+      "text": "Buscar soluções tecnológicas atualizadas para desafios reais."
     },
     {
-      "title": "Comunidade",
-      "text": "[conteúdo a confirmar pela LAES] Abrir atividades para a universidade e o público externo."
+      "title": "Impacto social",
+      "text": "Levar conhecimento e práticas de software para além da sala de aula."
+    },
+    {
+      "title": "Compartilhamento de conhecimento",
+      "text": "Difundir aprendizado entre estudantes, universidade e comunidade."
     }
   ],
   "history": [
     {
-      "year": "2025",
-      "title": "Criação da LAES-TO",
-      "text": "A UniCatólica passa a contar com a primeira Liga de Engenharia de Software do Tocantins, iniciativa estudantil com apoio da coordenação do curso."
+      "year": "2024",
+      "title": "Fundação da LAES",
+      "text": "Fundada em 13 de novembro de 2024 por um grupo de estudantes e professores da UniCatólica para aproximar a sala de aula da prática profissional e fomentar a produção científica e tecnológica em Engenharia de Software."
     },
     {
-      "year": "[a confirmar]",
-      "title": "Parcerias e oficinas",
-      "text": "[conteúdo a confirmar pela LAES] Relatos públicos citam parcerias e atividades com comunidades de tecnologia; detalhes oficiais devem ser validados pela diretoria."
+      "year": "Hoje",
+      "title": "Atuação contínua",
+      "text": "A Liga promove workshops, oficinas, palestras e projetos que integram ensino, pesquisa, extensão e mercado, abertos à comunidade acadêmica e ao público externo."
     }
   ]
 }

@@ -4,12 +4,15 @@
   "institution": "Universidade Católica do Tocantins (UniCatólica)",
   "city": "Palmas/TO",
   "tagline": "A primeira liga de Engenharia de Software do Tocantins",
-  "description": "Site oficial da LAES — espaço para conhecer a Liga, acompanhar projetos e eventos e saber como participar.",
-  "email": "[conteúdo a confirmar pela LAES]",
-  "whatsapp": "[conteúdo a confirmar pela LAES]",
-  "instagram": "[conteúdo a confirmar pela LAES]",
+  "description": "Site oficial da LAES — organização acadêmica sem fins lucrativos vinculada ao curso de Engenharia de Software da UniCatólica (Palmas/TO).",
+  "email": "liga.engsoft@gmail.com",
+  "whatsapp": "",
+  "instagram": "https://www.instagram.com/laes.eng/",
+  "instagramHandle": "@laes.eng",
   "linkedin": "https://www.linkedin.com/company/laesto",
   "address": "UniCatólica · Palmas/TO",
   "formEndpoint": "",
-  "domainHint": "laes.com.br"
+  "domainHint": "laes.com.br",
+  "tutor": "Prof. Me. Silvano Malfatti",
+  "courseCoordination": "Ma. Stéphany Martins"
 }

@@ -74,7 +74,7 @@ export function HomePage() {
           <div className="section-head">
             <div>
               <h2>Próximos eventos</h2>
-              <p>Lista carregada de <code>content/events.json</code>.</p>
+              <p>Workshops, palestras e encontros da Liga.</p>
             </div>
             <Link className="btn btn-ghost" to="/eventos">
               Agenda completa
@@ -84,7 +84,7 @@ export function HomePage() {
             loading={events.loading}
             error={events.error}
             empty={!events.loading && !events.error && upcoming.length === 0}
-            emptyText="Nenhum evento futuro no JSON no momento."
+            emptyText="Nenhum evento futuro publicado no momento."
           />
           <div className="card-grid">
             {upcoming.map((event) => (

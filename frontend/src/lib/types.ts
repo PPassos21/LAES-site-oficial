@@ -8,10 +8,13 @@ export type SiteContent = {
   email: string
   whatsapp: string
   instagram: string
+  instagramHandle?: string
   linkedin: string
   address: string
   formEndpoint: string
   domainHint: string
+  tutor?: string
+  courseCoordination?: string
 }
 
 export type HomeContent = {
