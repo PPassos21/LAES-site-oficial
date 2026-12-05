@@ -145,19 +145,36 @@ export function ContactPage() {
             <strong>Endereço:</strong> {site?.address}
           </p>
           <p className="muted" style={{ marginBottom: '0.75rem' }}>
-            <strong>E-mail:</strong> {site?.email}
+            <strong>E-mail:</strong>{' '}
+            <a href={`mailto:${site?.email}`}>{site?.email}</a>
           </p>
-          <p className="muted" style={{ marginBottom: '0.75rem' }}>
-            <strong>WhatsApp:</strong> {site?.whatsapp}
-          </p>
-          <p className="muted" style={{ marginBottom: '0.75rem' }}>
-            <strong>Instagram:</strong> {site?.instagram}
-          </p>
-          {site?.linkedin ? (
-            <a href={site.linkedin} target="_blank" rel="noreferrer" className="btn btn-ghost">
-              LinkedIn da LAES
-            </a>
+          {site?.whatsapp ? (
+            <p className="muted" style={{ marginBottom: '0.75rem' }}>
+              <strong>WhatsApp:</strong> {site.whatsapp}
+            </p>
           ) : null}
+          <p className="muted" style={{ marginBottom: '0.75rem' }}>
+            <strong>Instagram:</strong>{' '}
+            {site?.instagram ? (
+              <a href={site.instagram} target="_blank" rel="noreferrer">
+                {site.instagramHandle ?? site.instagram}
+              </a>
+            ) : (
+              '—'
+            )}
+          </p>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginTop: '0.5rem' }}>
+            {site?.instagram ? (
+              <a href={site.instagram} target="_blank" rel="noreferrer" className="btn btn-ghost">
+                Instagram
+              </a>
+            ) : null}
+            {site?.linkedin ? (
+              <a href={site.linkedin} target="_blank" rel="noreferrer" className="btn btn-ghost">
+                LinkedIn
+              </a>
+            ) : null}
+          </div>
         </aside>
       </div>
     </div>
