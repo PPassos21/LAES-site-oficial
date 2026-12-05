@@ -48,7 +48,8 @@ pnpm run start:dev
 Toda a documentação de arquitetura, fluxo de dados, diagramas e estratégias de infraestrutura (como o detalhamento do cache) estão centralizadas no nosso Notion.
 
 Acesse através do link abaixo:
-👉 **[Documentação Oficial - LAES Backend no Notion](https://www.notion.so/LAES-backend-documenta-o-319bf5a3dd2f8022b4b9d4dd1ed44b70)**
+👉 [LAES-API-Documentacao.pdf](https://github.com/user-attachments/files/35901500/LAES-API-Documentacao.pdf)
+
 
 ---
 **LAES** - Liga Acadêmica de Engenharia de Software
