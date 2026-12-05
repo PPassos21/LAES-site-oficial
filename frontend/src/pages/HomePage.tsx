@@ -1,10 +1,15 @@
 import { Link } from 'react-router-dom'
-import heroImage from '../assets/hero-campus.jpg'
 import { ContentState } from '../components/ContentState'
 import { PageMeta } from '../components/PageMeta'
 import { useContent } from '../hooks/useContent'
 import { formatEventDate, isUpcoming } from '../lib/dates'
 import type { EventsContent, HomeContent, SiteContent } from '../lib/types'
+
+const highlightLinks: Record<string, string> = {
+  'Sobre a Liga': '/sobre',
+  'Projetos e eventos': '/projetos',
+  'Processo seletivo': '/processo-seletivo',
+}
 
 export function HomePage() {
   const home = useContent<HomeContent>('home.json')
@@ -25,7 +30,10 @@ export function HomePage() {
 
       <section className="hero" aria-label="Apresentação LAES">
         <div className="hero-media">
-          <img src={heroImage} alt="Campus universitário ao entardecer, atmosfera acadêmica" />
+          <img
+            src={`${import.meta.env.BASE_URL}12-11_fachada_unidade_i-15.jpg`}
+            alt="Fachada da UniCatólica — Unidade I, Palmas/TO"
+          />
         </div>
         <div className="hero-content">
           <p className="hero-kicker">{home.data?.heroKicker ?? 'UniCatólica · Palmas/TO'}</p>
@@ -35,66 +43,78 @@ export function HomePage() {
           </h1>
           <p className="hero-text">{home.data?.heroText}</p>
           <div className="hero-actions">
-            <Link className="btn btn-accent" to={home.data?.ctaPrimary.to ?? '/eventos'}>
-              {home.data?.ctaPrimary.label ?? 'Ver eventos'}
+            <Link className="btn btn-accent" to={home.data?.ctaPrimary.to ?? '/sobre'}>
+              {home.data?.ctaPrimary.label ?? 'Conhecer a Liga'}
             </Link>
-            <Link
-              className="btn btn-ghost"
-              to={home.data?.ctaSecondary.to ?? '/processo-seletivo'}
-              style={{ color: 'white', borderColor: 'rgba(255,255,255,.35)' }}
-            >
-              {home.data?.ctaSecondary.label ?? 'Quero participar'}
+            <Link className="btn btn-on-dark" to={home.data?.ctaSecondary.to ?? '/processo-seletivo'}>
+              {home.data?.ctaSecondary.label ?? 'Processo seletivo'}
             </Link>
           </div>
         </div>
       </section>
 
-      <section className="section">
+      <section className="section section-paths">
         <div className="container">
-          <div className="section-head">
-            <div>
-              <h2>O que você encontra aqui</h2>
-              <p>{site.data?.tagline}</p>
-            </div>
+          <div className="section-intro">
+            <p className="eyebrow">Navegue</p>
+            <h2>O essencial da Liga</h2>
+            <p>{site.data?.tagline}</p>
           </div>
+
           <ContentState loading={home.loading} error={home.error} />
-          <div className="card-grid">
-            {(home.data?.highlights ?? []).map((item) => (
-              <article className="soft-card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p className="muted">{item.text}</p>
-              </article>
+
+          <div className="path-list">
+            {(home.data?.highlights ?? []).map((item, index) => (
+              <Link
+                className="path-item"
+                key={item.title}
+                to={highlightLinks[item.title] ?? '/sobre'}
+              >
+                <span className="path-index">0{index + 1}</span>
+                <span className="path-copy">
+                  <strong>{item.title}</strong>
+                  <span>{item.text}</span>
+                </span>
+                <span className="path-arrow" aria-hidden>
+                  →
+                </span>
+              </Link>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="section" style={{ paddingTop: 0 }}>
+      <section className="section section-events">
         <div className="container">
           <div className="section-head">
-            <div>
-              <h2>Próximos eventos</h2>
-              <p>Workshops, palestras e encontros da Liga.</p>
+            <div className="section-intro compact">
+              <p className="eyebrow">Agenda</p>
+              <h2>Próximos encontros</h2>
+              <p>Workshops, palestras e atividades da LAES.</p>
             </div>
             <Link className="btn btn-ghost" to="/eventos">
-              Agenda completa
+              Ver agenda
             </Link>
           </div>
+
           <ContentState
             loading={events.loading}
             error={events.error}
             empty={!events.loading && !events.error && upcoming.length === 0}
             emptyText="Nenhum evento futuro publicado no momento."
           />
-          <div className="card-grid">
+
+          <div className="event-list">
             {upcoming.map((event) => (
-              <Link className="soft-card" key={event.id} to={`/eventos/${event.slug}`}>
-                <div className="eyebrow">{event.category}</div>
-                <h3>{event.title}</h3>
-                <p className="muted">
-                  {formatEventDate(event.date)} · {event.location}
-                </p>
-                <span className="provisional">Conteúdo a confirmar</span>
+              <Link className="event-row" key={event.id} to={`/eventos/${event.slug}`}>
+                <div className="event-row-meta">
+                  <span className="eyebrow">{event.category}</span>
+                  <time dateTime={event.date}>{formatEventDate(event.date)}</time>
+                </div>
+                <div className="event-row-body">
+                  <h3>{event.title}</h3>
+                  <p>{event.location}</p>
+                </div>
               </Link>
             ))}
           </div>
